@@ -1,0 +1,2891 @@
+{
+  "readback": {
+    "case": {
+      "case_id": "lingwan-group-forward-companions",
+      "name": "菱湾捐赠点 · 分组样衣与伙伴签收演示",
+      "garment_count": 24,
+      "stations": [
+        {
+          "station_id": "west_partner",
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "options": {
+            "min_partners": 2,
+            "recompile_mode": "partition",
+            "include_withdrawn": true
+          },
+          "plan_summary": {
+            "kept_original_group_ids": [
+              "DG1-warm-core",
+              "DG2-rain-core",
+              "DG3-wash-core",
+              "DG4-two-cores"
+            ],
+            "failing_original_group_ids": [
+              "DG5-fleece-core",
+              "DG6-tail"
+            ],
+            "totals": {
+              "original_groups_kept": 4,
+              "original_groups_failing": 2,
+              "recompiled_groups": 2,
+              "draft_sample_mismatch_current_tags": 43,
+              "draft_recorded_tag_mismatch": 41,
+              "recompiled_minimum_mismatch": 11,
+              "final_total_mismatch_current_tags": 40,
+              "failing_groups_baseline_cost": 14,
+              "optimization_savings": 3,
+              "unplaceable_item_ids": [],
+              "complete": true
+            }
+          }
+        },
+        {
+          "station_id": "market_partner",
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "options": {
+            "min_partners": 2,
+            "recompile_mode": "resample",
+            "include_withdrawn": true
+          },
+          "plan_summary": {
+            "kept_original_group_ids": [
+              "DG1-warm-core",
+              "DG2-rain-core",
+              "DG3-wash-core",
+              "DG4-two-cores",
+              "DG5-fleece-core"
+            ],
+            "failing_original_group_ids": [
+              "DG6-tail"
+            ],
+            "totals": {
+              "original_groups_kept": 5,
+              "original_groups_failing": 1,
+              "recompiled_groups": 1,
+              "draft_sample_mismatch_current_tags": 43,
+              "draft_recorded_tag_mismatch": 41,
+              "recompiled_minimum_mismatch": 7,
+              "final_total_mismatch_current_tags": 41,
+              "failing_groups_baseline_cost": 9,
+              "optimization_savings": 2,
+              "unplaceable_item_ids": [],
+              "complete": true
+            }
+          }
+        }
+      ]
+    },
+    "stations": [
+      {
+        "station_id": "west_partner",
+        "options": {
+          "min_partners": 2,
+          "recompile_mode": "partition",
+          "include_withdrawn": true
+        },
+        "original_draft": {
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "batch_id": "lingwan-batch-gf-24",
+          "name": "菱湾同一批 24 件衣物原稿分组",
+          "groups": [
+            {
+              "group_id": "DG1-warm-core",
+              "sample_id": "GF-003",
+              "sample_tags": "warm.hood",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "DG2-rain-core",
+              "sample_id": "GF-006",
+              "sample_tags": "rain_shell",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "DG3-wash-core",
+              "sample_id": "GF-010",
+              "sample_tags": "washable",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "DG4-two-cores",
+              "sample_id": "GF-011",
+              "sample_tags": "washable.light",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "DG5-fleece-core",
+              "sample_id": "GF-016",
+              "sample_tags": "fleece.warm.hood",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "DG6-tail",
+              "sample_id": "GF-022",
+              "sample_tags": "long.washable",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        },
+        "history": [
+          {
+            "receipt_id": "W-R1",
+            "station_id": "west_partner",
+            "seq": 1,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "W-A",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "W-B",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "W-C",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "W-D",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "W-E",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "W-F",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "W-P",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "W-S",
+                "member_ids": [
+                  "GF-023"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "W-R2-WITHDRAWN",
+            "station_id": "west_partner",
+            "seq": 2,
+            "withdrawn": true,
+            "withdrawn_group_ids": [],
+            "actor": "west-supervisor",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "W-A2",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "W-B2",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "W-C2",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "W-D2",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "W-Ea",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015"
+                ]
+              },
+              {
+                "group_id": "W-Eb",
+                "member_ids": [
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "W-F2",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "W-P2",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "W-S2",
+                "member_ids": [
+                  "GF-023"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "W-R3",
+            "station_id": "west_partner",
+            "seq": 3,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "W-A3",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "W-B3",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "W-C3",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "W-D3",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "W-E3",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "W-F3",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "W-P3",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "W-S3",
+                "member_ids": [
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "R-00001",
+            "station_id": "west_partner",
+            "seq": 4,
+            "withdrawn": true,
+            "withdrawn_group_ids": [],
+            "actor": "concurrent-clerk-7",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "DG1-warm-core",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "DG2-rain-core",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "DG3-wash-core",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "DG4-two-cores",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013",
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "RC-01",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016"
+                ]
+              },
+              {
+                "group_id": "RC-02",
+                "member_ids": [
+                  "GF-017",
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          }
+        ],
+        "plan": {
+          "station_id": "west_partner",
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "batch_id": "lingwan-batch-gf-24",
+          "rules": {
+            "min_partners": 2,
+            "min_new_group_size": 3,
+            "include_withdrawn_receipts": true,
+            "recompile_mode": "partition",
+            "cost_metric": "sum_of_symmetric_difference_tag_counts_to_group_sample",
+            "tag_vocabulary_order": [
+              "easy_zip",
+              "fleece",
+              "high_vis",
+              "hood",
+              "light",
+              "long",
+              "rain_shell",
+              "warm",
+              "washable"
+            ]
+          },
+          "history_summary": {
+            "stable_classes": [
+              [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ],
+              [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ],
+              [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ],
+              [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ],
+              [
+                "GF-014",
+                "GF-015"
+              ],
+              [
+                "GF-016",
+                "GF-017"
+              ],
+              [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ],
+              [
+                "GF-021",
+                "GF-022"
+              ]
+            ],
+            "companion_counts": {
+              "GF-001": 3,
+              "GF-002": 3,
+              "GF-003": 3,
+              "GF-004": 3,
+              "GF-005": 2,
+              "GF-006": 2,
+              "GF-007": 2,
+              "GF-008": 2,
+              "GF-009": 2,
+              "GF-010": 2,
+              "GF-011": 2,
+              "GF-012": 2,
+              "GF-013": 2,
+              "GF-014": 1,
+              "GF-015": 1,
+              "GF-016": 1,
+              "GF-017": 1,
+              "GF-018": 2,
+              "GF-019": 2,
+              "GF-020": 2,
+              "GF-021": 1,
+              "GF-022": 1,
+              "GF-023": 0,
+              "GF-024": 0
+            }
+          },
+          "original_verdicts": [
+            {
+              "group_id": "DG1-warm-core",
+              "sample_id": "GF-003",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-001": [
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ],
+                "GF-002": [
+                  "GF-001",
+                  "GF-003",
+                  "GF-004"
+                ],
+                "GF-003": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-004"
+                ],
+                "GF-004": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG2-rain-core",
+              "sample_id": "GF-006",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-005": [
+                  "GF-006",
+                  "GF-007"
+                ],
+                "GF-006": [
+                  "GF-005",
+                  "GF-007"
+                ],
+                "GF-007": [
+                  "GF-005",
+                  "GF-006"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG3-wash-core",
+              "sample_id": "GF-010",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-008": [
+                  "GF-009",
+                  "GF-010"
+                ],
+                "GF-009": [
+                  "GF-008",
+                  "GF-010"
+                ],
+                "GF-010": [
+                  "GF-008",
+                  "GF-009"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG4-two-cores",
+              "sample_id": "GF-011",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-011": [
+                  "GF-012",
+                  "GF-013"
+                ],
+                "GF-012": [
+                  "GF-011",
+                  "GF-013"
+                ],
+                "GF-013": [
+                  "GF-011",
+                  "GF-012"
+                ],
+                "GF-018": [
+                  "GF-019",
+                  "GF-020"
+                ],
+                "GF-019": [
+                  "GF-018",
+                  "GF-020"
+                ],
+                "GF-020": [
+                  "GF-018",
+                  "GF-019"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG5-fleece-core",
+              "sample_id": "GF-016",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ],
+              "ok": false,
+              "in_group_stable_partners": {
+                "GF-014": [
+                  "GF-015"
+                ],
+                "GF-015": [
+                  "GF-014"
+                ],
+                "GF-016": [
+                  "GF-017"
+                ],
+                "GF-017": [
+                  "GF-016"
+                ]
+              },
+              "deficient_item_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "DG6-tail",
+              "sample_id": "GF-022",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ],
+              "ok": false,
+              "in_group_stable_partners": {
+                "GF-021": [
+                  "GF-022"
+                ],
+                "GF-022": [
+                  "GF-021"
+                ],
+                "GF-023": [],
+                "GF-024": []
+              },
+              "deficient_item_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ],
+          "kept_original_group_ids": [
+            "DG1-warm-core",
+            "DG2-rain-core",
+            "DG3-wash-core",
+            "DG4-two-cores"
+          ],
+          "failing_original_group_ids": [
+            "DG5-fleece-core",
+            "DG6-tail"
+          ],
+          "original_draft": {
+            "draft_id": "lingwan-original-manuscript-gf-001",
+            "groups": [
+              {
+                "group_id": "DG1-warm-core",
+                "sample_id": "GF-003",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ],
+                "recorded_sample_tags": "hood.warm"
+              },
+              {
+                "group_id": "DG2-rain-core",
+                "sample_id": "GF-006",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ],
+                "recorded_sample_tags": "rain_shell"
+              },
+              {
+                "group_id": "DG3-wash-core",
+                "sample_id": "GF-010",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ],
+                "recorded_sample_tags": "washable"
+              },
+              {
+                "group_id": "DG4-two-cores",
+                "sample_id": "GF-011",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013",
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ],
+                "recorded_sample_tags": "light.washable"
+              },
+              {
+                "group_id": "DG5-fleece-core",
+                "sample_id": "GF-016",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ],
+                "recorded_sample_tags": "fleece.hood.warm"
+              },
+              {
+                "group_id": "DG6-tail",
+                "sample_id": "GF-022",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ],
+                "recorded_sample_tags": "long.washable"
+              }
+            ]
+          },
+          "recompilation": {
+            "pool_ids": [
+              "GF-014",
+              "GF-015",
+              "GF-016",
+              "GF-017",
+              "GF-021",
+              "GF-022",
+              "GF-023",
+              "GF-024"
+            ],
+            "min_group_size": 3,
+            "groups": [
+              {
+                "compiled_group_id": "RC-01",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016"
+                ],
+                "sample_id": "GF-016",
+                "optimal_sample_ids": [
+                  "GF-016"
+                ],
+                "representative_tags": "fleece.hood.warm",
+                "cost": 2,
+                "member_distances": [
+                  {
+                    "item_id": "GF-014",
+                    "distance": 1,
+                    "differing_tags": [
+                      "hood"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-015",
+                    "distance": 1,
+                    "differing_tags": [
+                      "warm"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-016",
+                    "distance": 0,
+                    "differing_tags": []
+                  }
+                ]
+              },
+              {
+                "compiled_group_id": "RC-02",
+                "member_ids": [
+                  "GF-017",
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ],
+                "sample_id": "GF-023",
+                "optimal_sample_ids": [
+                  "GF-023"
+                ],
+                "representative_tags": "easy_zip.light",
+                "cost": 9,
+                "member_distances": [
+                  {
+                    "item_id": "GF-017",
+                    "distance": 2,
+                    "differing_tags": [
+                      "easy_zip",
+                      "fleece"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-021",
+                    "distance": 2,
+                    "differing_tags": [
+                      "light",
+                      "long"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-022",
+                    "distance": 4,
+                    "differing_tags": [
+                      "easy_zip",
+                      "light",
+                      "long",
+                      "washable"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-023",
+                    "distance": 0,
+                    "differing_tags": []
+                  },
+                  {
+                    "item_id": "GF-024",
+                    "distance": 1,
+                    "differing_tags": [
+                      "washable"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "total_cost": 11,
+            "unplaceable_ids": [],
+            "solver": "exact_subset_dp",
+            "proven_optimal": true,
+            "mode": "partition_min_group_size",
+            "source_draft_group_ids": [
+              "DG5-fleece-core",
+              "DG6-tail"
+            ]
+          },
+          "forwarded_groups": [
+            {
+              "source": "original",
+              "group_id": "DG1-warm-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-003",
+              "representative_tags": "hood.warm",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ],
+              "distance_cost_current_tags": 5,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG2-rain-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-006",
+              "representative_tags": "rain_shell",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ],
+              "distance_cost_current_tags": 3,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG3-wash-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-010",
+              "representative_tags": "washable",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ],
+              "distance_cost_current_tags": 7,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG4-two-cores",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-011",
+              "representative_tags": "light.washable",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ],
+              "distance_cost_current_tags": 14,
+              "companion_check": "passed"
+            },
+            {
+              "source": "recompiled_partition",
+              "group_id": "RC-01",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-016",
+              "optimal_sample_ids": [
+                "GF-016"
+              ],
+              "representative_tags": "fleece.hood.warm",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016"
+              ],
+              "distance_cost_current_tags": 2,
+              "member_distances": [
+                {
+                  "item_id": "GF-014",
+                  "distance": 1,
+                  "differing_tags": [
+                    "hood"
+                  ]
+                },
+                {
+                  "item_id": "GF-015",
+                  "distance": 1,
+                  "differing_tags": [
+                    "warm"
+                  ]
+                },
+                {
+                  "item_id": "GF-016",
+                  "distance": 0,
+                  "differing_tags": []
+                }
+              ],
+              "companion_check": "new_group_size>=3"
+            },
+            {
+              "source": "recompiled_partition",
+              "group_id": "RC-02",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-023",
+              "optimal_sample_ids": [
+                "GF-023"
+              ],
+              "representative_tags": "easy_zip.light",
+              "member_ids": [
+                "GF-017",
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ],
+              "distance_cost_current_tags": 9,
+              "member_distances": [
+                {
+                  "item_id": "GF-017",
+                  "distance": 2,
+                  "differing_tags": [
+                    "easy_zip",
+                    "fleece"
+                  ]
+                },
+                {
+                  "item_id": "GF-021",
+                  "distance": 2,
+                  "differing_tags": [
+                    "light",
+                    "long"
+                  ]
+                },
+                {
+                  "item_id": "GF-022",
+                  "distance": 4,
+                  "differing_tags": [
+                    "easy_zip",
+                    "light",
+                    "long",
+                    "washable"
+                  ]
+                },
+                {
+                  "item_id": "GF-023",
+                  "distance": 0,
+                  "differing_tags": []
+                },
+                {
+                  "item_id": "GF-024",
+                  "distance": 1,
+                  "differing_tags": [
+                    "washable"
+                  ]
+                }
+              ],
+              "companion_check": "new_group_size>=3"
+            }
+          ],
+          "totals": {
+            "original_groups_kept": 4,
+            "original_groups_failing": 2,
+            "recompiled_groups": 2,
+            "draft_sample_mismatch_current_tags": 43,
+            "draft_recorded_tag_mismatch": 41,
+            "recompiled_minimum_mismatch": 11,
+            "final_total_mismatch_current_tags": 40,
+            "failing_groups_baseline_cost": 14,
+            "optimization_savings": 3,
+            "unplaceable_item_ids": [],
+            "complete": true
+          }
+        }
+      },
+      {
+        "station_id": "market_partner",
+        "options": {
+          "min_partners": 2,
+          "recompile_mode": "resample",
+          "include_withdrawn": true
+        },
+        "original_draft": {
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "batch_id": "lingwan-batch-gf-24",
+          "name": "菱湾同一批 24 件衣物原稿分组",
+          "groups": [
+            {
+              "group_id": "DG1-warm-core",
+              "sample_id": "GF-003",
+              "sample_tags": "warm.hood",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "DG2-rain-core",
+              "sample_id": "GF-006",
+              "sample_tags": "rain_shell",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "DG3-wash-core",
+              "sample_id": "GF-010",
+              "sample_tags": "washable",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "DG4-two-cores",
+              "sample_id": "GF-011",
+              "sample_tags": "washable.light",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "DG5-fleece-core",
+              "sample_id": "GF-016",
+              "sample_tags": "fleece.warm.hood",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "DG6-tail",
+              "sample_id": "GF-022",
+              "sample_tags": "long.washable",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        },
+        "history": [
+          {
+            "receipt_id": "M-R1",
+            "station_id": "market_partner",
+            "seq": 1,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "M-1a",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "M-2a",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "M-3a",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "M-4a",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "M-5a",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "M-6a",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "M-7a",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "M-R2-WITHDRAWN",
+            "station_id": "market_partner",
+            "seq": 2,
+            "withdrawn": true,
+            "withdrawn_group_ids": [],
+            "actor": "market-supervisor",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "M-1b",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "M-2b",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "M-3b",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "M-4b",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "M-5b",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "M-6b",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "M-7a",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "M-7b",
+                "member_ids": [
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "M-R3",
+            "station_id": "market_partner",
+            "seq": 3,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "M-1c",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "M-2c",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "M-3c",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "M-4c",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "M-5c",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "M-6c",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "M-7c",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          }
+        ],
+        "plan": {
+          "station_id": "market_partner",
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "batch_id": "lingwan-batch-gf-24",
+          "rules": {
+            "min_partners": 2,
+            "min_new_group_size": 3,
+            "include_withdrawn_receipts": true,
+            "recompile_mode": "resample",
+            "cost_metric": "sum_of_symmetric_difference_tag_counts_to_group_sample",
+            "tag_vocabulary_order": [
+              "easy_zip",
+              "fleece",
+              "high_vis",
+              "hood",
+              "light",
+              "long",
+              "rain_shell",
+              "warm",
+              "washable"
+            ]
+          },
+          "history_summary": {
+            "stable_classes": [
+              [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ],
+              [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ],
+              [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ],
+              [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ],
+              [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ],
+              [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ],
+              [
+                "GF-021",
+                "GF-022"
+              ],
+              [
+                "GF-023",
+                "GF-024"
+              ]
+            ],
+            "companion_counts": {
+              "GF-001": 3,
+              "GF-002": 3,
+              "GF-003": 3,
+              "GF-004": 3,
+              "GF-005": 2,
+              "GF-006": 2,
+              "GF-007": 2,
+              "GF-008": 2,
+              "GF-009": 2,
+              "GF-010": 2,
+              "GF-011": 2,
+              "GF-012": 2,
+              "GF-013": 2,
+              "GF-014": 3,
+              "GF-015": 3,
+              "GF-016": 3,
+              "GF-017": 3,
+              "GF-018": 2,
+              "GF-019": 2,
+              "GF-020": 2,
+              "GF-021": 1,
+              "GF-022": 1,
+              "GF-023": 1,
+              "GF-024": 1
+            }
+          },
+          "original_verdicts": [
+            {
+              "group_id": "DG1-warm-core",
+              "sample_id": "GF-003",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-001": [
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ],
+                "GF-002": [
+                  "GF-001",
+                  "GF-003",
+                  "GF-004"
+                ],
+                "GF-003": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-004"
+                ],
+                "GF-004": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG2-rain-core",
+              "sample_id": "GF-006",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-005": [
+                  "GF-006",
+                  "GF-007"
+                ],
+                "GF-006": [
+                  "GF-005",
+                  "GF-007"
+                ],
+                "GF-007": [
+                  "GF-005",
+                  "GF-006"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG3-wash-core",
+              "sample_id": "GF-010",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-008": [
+                  "GF-009",
+                  "GF-010"
+                ],
+                "GF-009": [
+                  "GF-008",
+                  "GF-010"
+                ],
+                "GF-010": [
+                  "GF-008",
+                  "GF-009"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG4-two-cores",
+              "sample_id": "GF-011",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-011": [
+                  "GF-012",
+                  "GF-013"
+                ],
+                "GF-012": [
+                  "GF-011",
+                  "GF-013"
+                ],
+                "GF-013": [
+                  "GF-011",
+                  "GF-012"
+                ],
+                "GF-018": [
+                  "GF-019",
+                  "GF-020"
+                ],
+                "GF-019": [
+                  "GF-018",
+                  "GF-020"
+                ],
+                "GF-020": [
+                  "GF-018",
+                  "GF-019"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG5-fleece-core",
+              "sample_id": "GF-016",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ],
+              "ok": true,
+              "in_group_stable_partners": {
+                "GF-014": [
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ],
+                "GF-015": [
+                  "GF-014",
+                  "GF-016",
+                  "GF-017"
+                ],
+                "GF-016": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-017"
+                ],
+                "GF-017": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016"
+                ]
+              },
+              "deficient_item_ids": []
+            },
+            {
+              "group_id": "DG6-tail",
+              "sample_id": "GF-022",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ],
+              "ok": false,
+              "in_group_stable_partners": {
+                "GF-021": [
+                  "GF-022"
+                ],
+                "GF-022": [
+                  "GF-021"
+                ],
+                "GF-023": [
+                  "GF-024"
+                ],
+                "GF-024": [
+                  "GF-023"
+                ]
+              },
+              "deficient_item_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ],
+          "kept_original_group_ids": [
+            "DG1-warm-core",
+            "DG2-rain-core",
+            "DG3-wash-core",
+            "DG4-two-cores",
+            "DG5-fleece-core"
+          ],
+          "failing_original_group_ids": [
+            "DG6-tail"
+          ],
+          "original_draft": {
+            "draft_id": "lingwan-original-manuscript-gf-001",
+            "groups": [
+              {
+                "group_id": "DG1-warm-core",
+                "sample_id": "GF-003",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ],
+                "recorded_sample_tags": "hood.warm"
+              },
+              {
+                "group_id": "DG2-rain-core",
+                "sample_id": "GF-006",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ],
+                "recorded_sample_tags": "rain_shell"
+              },
+              {
+                "group_id": "DG3-wash-core",
+                "sample_id": "GF-010",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ],
+                "recorded_sample_tags": "washable"
+              },
+              {
+                "group_id": "DG4-two-cores",
+                "sample_id": "GF-011",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013",
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ],
+                "recorded_sample_tags": "light.washable"
+              },
+              {
+                "group_id": "DG5-fleece-core",
+                "sample_id": "GF-016",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ],
+                "recorded_sample_tags": "fleece.hood.warm"
+              },
+              {
+                "group_id": "DG6-tail",
+                "sample_id": "GF-022",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ],
+                "recorded_sample_tags": "long.washable"
+              }
+            ]
+          },
+          "recompilation": {
+            "mode": "resample_preserve_boundaries",
+            "pool_ids": [
+              "GF-021",
+              "GF-022",
+              "GF-023",
+              "GF-024"
+            ],
+            "groups": [
+              {
+                "group_id": "DG6-tail",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ],
+                "original_sample_id": "GF-022",
+                "sample_id": "GF-021",
+                "optimal_sample_ids": [
+                  "GF-021",
+                  "GF-023",
+                  "GF-024"
+                ],
+                "representative_tags": "easy_zip.long",
+                "cost": 7,
+                "member_distances": [
+                  {
+                    "item_id": "GF-021",
+                    "distance": 0,
+                    "differing_tags": []
+                  },
+                  {
+                    "item_id": "GF-022",
+                    "distance": 2,
+                    "differing_tags": [
+                      "easy_zip",
+                      "washable"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-023",
+                    "distance": 2,
+                    "differing_tags": [
+                      "light",
+                      "long"
+                    ]
+                  },
+                  {
+                    "item_id": "GF-024",
+                    "distance": 3,
+                    "differing_tags": [
+                      "light",
+                      "long",
+                      "washable"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "total_cost": 7,
+            "unplaceable_ids": [],
+            "solver": "exact_medoid_enumeration",
+            "proven_optimal": true
+          },
+          "forwarded_groups": [
+            {
+              "source": "original",
+              "group_id": "DG1-warm-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-003",
+              "representative_tags": "hood.warm",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ],
+              "distance_cost_current_tags": 5,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG2-rain-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-006",
+              "representative_tags": "rain_shell",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ],
+              "distance_cost_current_tags": 3,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG3-wash-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-010",
+              "representative_tags": "washable",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ],
+              "distance_cost_current_tags": 7,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG4-two-cores",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-011",
+              "representative_tags": "light.washable",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ],
+              "distance_cost_current_tags": 14,
+              "companion_check": "passed"
+            },
+            {
+              "source": "original",
+              "group_id": "DG5-fleece-core",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "sample_id": "GF-016",
+              "representative_tags": "fleece.hood.warm",
+              "uses_corrected_sample_tags": false,
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ],
+              "distance_cost_current_tags": 5,
+              "companion_check": "passed"
+            },
+            {
+              "source": "recompiled_resample",
+              "group_id": "DG6-tail",
+              "draft_id": "lingwan-original-manuscript-gf-001",
+              "original_sample_id": "GF-022",
+              "sample_id": "GF-021",
+              "optimal_sample_ids": [
+                "GF-021",
+                "GF-023",
+                "GF-024"
+              ],
+              "representative_tags": "easy_zip.long",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ],
+              "distance_cost_current_tags": 7,
+              "companion_check": "recompiled_medoid"
+            }
+          ],
+          "totals": {
+            "original_groups_kept": 5,
+            "original_groups_failing": 1,
+            "recompiled_groups": 1,
+            "draft_sample_mismatch_current_tags": 43,
+            "draft_recorded_tag_mismatch": 41,
+            "recompiled_minimum_mismatch": 7,
+            "final_total_mismatch_current_tags": 41,
+            "failing_groups_baseline_cost": 9,
+            "optimization_savings": 2,
+            "unplaceable_item_ids": [],
+            "complete": true
+          }
+        }
+      }
+    ],
+    "journal": [
+      {
+        "seq": 1,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "original.stored",
+        "resource": "lingwan-original-manuscript-gf-001",
+        "details": {
+          "groups": 6
+        }
+      },
+      {
+        "seq": 2,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "history.seeded",
+        "resource": "west_partner",
+        "details": {
+          "receipt_id": "W-R1",
+          "seq": 1,
+          "withdrawn": false
+        }
+      },
+      {
+        "seq": 3,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "history.seeded",
+        "resource": "west_partner",
+        "details": {
+          "receipt_id": "W-R2-WITHDRAWN",
+          "seq": 2,
+          "withdrawn": true
+        }
+      },
+      {
+        "seq": 4,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "history.seeded",
+        "resource": "west_partner",
+        "details": {
+          "receipt_id": "W-R3",
+          "seq": 3,
+          "withdrawn": false
+        }
+      },
+      {
+        "seq": 5,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "original.stored",
+        "resource": "lingwan-original-manuscript-gf-001",
+        "details": {
+          "groups": 6
+        }
+      },
+      {
+        "seq": 6,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "history.seeded",
+        "resource": "market_partner",
+        "details": {
+          "receipt_id": "M-R1",
+          "seq": 1,
+          "withdrawn": false
+        }
+      },
+      {
+        "seq": 7,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "history.seeded",
+        "resource": "market_partner",
+        "details": {
+          "receipt_id": "M-R2-WITHDRAWN",
+          "seq": 2,
+          "withdrawn": true
+        }
+      },
+      {
+        "seq": 8,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "history.seeded",
+        "resource": "market_partner",
+        "details": {
+          "receipt_id": "M-R3",
+          "seq": 3,
+          "withdrawn": false
+        }
+      },
+      {
+        "seq": 9,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "signoff.recorded",
+        "resource": "west_partner",
+        "details": {
+          "order": 1,
+          "receipt_id": "R-00001",
+          "seq": 4,
+          "group_count": 6,
+          "garment_count": 24,
+          "actor": "concurrent-clerk-7",
+          "idempotency_key": "demo-west-sign-storm"
+        }
+      },
+      {
+        "seq": 10,
+        "at": "2026-12-06T03:38:06+00:00",
+        "action": "group.withdrawn",
+        "resource": "west_partner",
+        "details": {
+          "receipt_id": "R-00001",
+          "withdrawn_group_id": null,
+          "reason": "演示撤回：分组仍计入历次看过的签收",
+          "actor": "west-supervisor",
+          "already_withdrawn": false,
+          "idempotency_key": "demo-west-withdraw-1"
+        }
+      }
+    ],
+    "ledger_snapshot": {
+      "journal": [
+        {
+          "seq": 1,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "original.stored",
+          "resource": "lingwan-original-manuscript-gf-001",
+          "details": {
+            "groups": 6
+          }
+        },
+        {
+          "seq": 2,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "history.seeded",
+          "resource": "west_partner",
+          "details": {
+            "receipt_id": "W-R1",
+            "seq": 1,
+            "withdrawn": false
+          }
+        },
+        {
+          "seq": 3,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "history.seeded",
+          "resource": "west_partner",
+          "details": {
+            "receipt_id": "W-R2-WITHDRAWN",
+            "seq": 2,
+            "withdrawn": true
+          }
+        },
+        {
+          "seq": 4,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "history.seeded",
+          "resource": "west_partner",
+          "details": {
+            "receipt_id": "W-R3",
+            "seq": 3,
+            "withdrawn": false
+          }
+        },
+        {
+          "seq": 5,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "original.stored",
+          "resource": "lingwan-original-manuscript-gf-001",
+          "details": {
+            "groups": 6
+          }
+        },
+        {
+          "seq": 6,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "history.seeded",
+          "resource": "market_partner",
+          "details": {
+            "receipt_id": "M-R1",
+            "seq": 1,
+            "withdrawn": false
+          }
+        },
+        {
+          "seq": 7,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "history.seeded",
+          "resource": "market_partner",
+          "details": {
+            "receipt_id": "M-R2-WITHDRAWN",
+            "seq": 2,
+            "withdrawn": true
+          }
+        },
+        {
+          "seq": 8,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "history.seeded",
+          "resource": "market_partner",
+          "details": {
+            "receipt_id": "M-R3",
+            "seq": 3,
+            "withdrawn": false
+          }
+        },
+        {
+          "seq": 9,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "signoff.recorded",
+          "resource": "west_partner",
+          "details": {
+            "order": 1,
+            "receipt_id": "R-00001",
+            "seq": 4,
+            "group_count": 6,
+            "garment_count": 24,
+            "actor": "concurrent-clerk-7",
+            "idempotency_key": "demo-west-sign-storm"
+          }
+        },
+        {
+          "seq": 10,
+          "at": "2026-12-06T03:38:06+00:00",
+          "action": "group.withdrawn",
+          "resource": "west_partner",
+          "details": {
+            "receipt_id": "R-00001",
+            "withdrawn_group_id": null,
+            "reason": "演示撤回：分组仍计入历次看过的签收",
+            "actor": "west-supervisor",
+            "already_withdrawn": false,
+            "idempotency_key": "demo-west-withdraw-1"
+          }
+        }
+      ],
+      "receipts": {
+        "west_partner": [
+          {
+            "receipt_id": "W-R1",
+            "station_id": "west_partner",
+            "seq": 1,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "W-A",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "W-B",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "W-C",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "W-D",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "W-E",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "W-F",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "W-P",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "W-S",
+                "member_ids": [
+                  "GF-023"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "W-R2-WITHDRAWN",
+            "station_id": "west_partner",
+            "seq": 2,
+            "withdrawn": true,
+            "withdrawn_group_ids": [],
+            "actor": "west-supervisor",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "W-A2",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "W-B2",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "W-C2",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "W-D2",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "W-Ea",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015"
+                ]
+              },
+              {
+                "group_id": "W-Eb",
+                "member_ids": [
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "W-F2",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "W-P2",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "W-S2",
+                "member_ids": [
+                  "GF-023"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "W-R3",
+            "station_id": "west_partner",
+            "seq": 3,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "W-A3",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "W-B3",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "W-C3",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "W-D3",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "W-E3",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "W-F3",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "W-P3",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "W-S3",
+                "member_ids": [
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "R-00001",
+            "station_id": "west_partner",
+            "seq": 4,
+            "withdrawn": true,
+            "withdrawn_group_ids": [],
+            "actor": "concurrent-clerk-7",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "DG1-warm-core",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "DG2-rain-core",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "DG3-wash-core",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "DG4-two-cores",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013",
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "RC-01",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016"
+                ]
+              },
+              {
+                "group_id": "RC-02",
+                "member_ids": [
+                  "GF-017",
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          }
+        ],
+        "market_partner": [
+          {
+            "receipt_id": "M-R1",
+            "station_id": "market_partner",
+            "seq": 1,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "M-1a",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "M-2a",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "M-3a",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "M-4a",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "M-5a",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "M-6a",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "M-7a",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "M-R2-WITHDRAWN",
+            "station_id": "market_partner",
+            "seq": 2,
+            "withdrawn": true,
+            "withdrawn_group_ids": [],
+            "actor": "market-supervisor",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "M-1b",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "M-2b",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "M-3b",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "M-4b",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "M-5b",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "M-6b",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "M-7a",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022"
+                ]
+              },
+              {
+                "group_id": "M-7b",
+                "member_ids": [
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          },
+          {
+            "receipt_id": "M-R3",
+            "station_id": "market_partner",
+            "seq": 3,
+            "withdrawn": false,
+            "withdrawn_group_ids": [],
+            "actor": "station-clerk",
+            "note": null,
+            "groups": [
+              {
+                "group_id": "M-1c",
+                "member_ids": [
+                  "GF-001",
+                  "GF-002",
+                  "GF-003",
+                  "GF-004"
+                ]
+              },
+              {
+                "group_id": "M-2c",
+                "member_ids": [
+                  "GF-005",
+                  "GF-006",
+                  "GF-007"
+                ]
+              },
+              {
+                "group_id": "M-3c",
+                "member_ids": [
+                  "GF-008",
+                  "GF-009",
+                  "GF-010"
+                ]
+              },
+              {
+                "group_id": "M-4c",
+                "member_ids": [
+                  "GF-011",
+                  "GF-012",
+                  "GF-013"
+                ]
+              },
+              {
+                "group_id": "M-5c",
+                "member_ids": [
+                  "GF-014",
+                  "GF-015",
+                  "GF-016",
+                  "GF-017"
+                ]
+              },
+              {
+                "group_id": "M-6c",
+                "member_ids": [
+                  "GF-018",
+                  "GF-019",
+                  "GF-020"
+                ]
+              },
+              {
+                "group_id": "M-7c",
+                "member_ids": [
+                  "GF-021",
+                  "GF-022",
+                  "GF-023",
+                  "GF-024"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "originals": {
+        "lingwan-original-manuscript-gf-001": {
+          "draft_id": "lingwan-original-manuscript-gf-001",
+          "batch_id": "lingwan-batch-gf-24",
+          "name": "菱湾同一批 24 件衣物原稿分组",
+          "groups": [
+            {
+              "group_id": "DG1-warm-core",
+              "sample_id": "GF-003",
+              "sample_tags": "warm.hood",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "DG2-rain-core",
+              "sample_id": "GF-006",
+              "sample_tags": "rain_shell",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "DG3-wash-core",
+              "sample_id": "GF-010",
+              "sample_tags": "washable",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "DG4-two-cores",
+              "sample_id": "GF-011",
+              "sample_tags": "washable.light",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013",
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "DG5-fleece-core",
+              "sample_id": "GF-016",
+              "sample_tags": "fleece.warm.hood",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "DG6-tail",
+              "sample_id": "GF-022",
+              "sample_tags": "long.washable",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        }
+      },
+      "idempotency_keys": [
+        "demo-west-sign-storm",
+        "demo-west-withdraw-1"
+      ]
+    }
+  },
+  "verification": {
+    "west_exact_dp_matches_bruteforce": {
+      "dp_cost": 11,
+      "bruteforce_cost": 11,
+      "blocks_match": true
+    },
+    "concurrent_same_key_sign_storm": {
+      "threads": 8,
+      "winner_receipt_id": "R-00001",
+      "replayed_calls": 7,
+      "distinct_receipt_ids_returned": [
+        "R-00001"
+      ],
+      "west_receipt_count_after": 4,
+      "exactly_one_new_receipt": true
+    },
+    "same_key_retry_after_storm": {
+      "replayed": true,
+      "receipt_id": "R-00001",
+      "west_receipt_count": 4
+    },
+    "withdraw_keeps_history": {
+      "target": "R-00001",
+      "receipt_withdrawn": true,
+      "west_receipt_count": 4,
+      "withdrawn_receipt_ids": [
+        "R-00001",
+        "W-R2-WITHDRAWN"
+      ],
+      "seed_withdrawn_still_present": true
+    },
+    "original_readback_immutable": {
+      "draft_id": "lingwan-original-manuscript-gf-001",
+      "first_group_id_unchanged": "DG1-warm-core",
+      "mutation_isolated": true
+    },
+    "counterfactual_withdrawn": {
+      "with_withdrawn_included": [
+        {
+          "group_id": "DG1-warm-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG2-rain-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG3-wash-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG4-two-cores",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG5-fleece-core",
+          "ok": false,
+          "deficient_item_ids": [
+            "GF-014",
+            "GF-015",
+            "GF-016",
+            "GF-017"
+          ]
+        },
+        {
+          "group_id": "DG6-tail",
+          "ok": false,
+          "deficient_item_ids": [
+            "GF-021",
+            "GF-022",
+            "GF-023",
+            "GF-024"
+          ]
+        }
+      ],
+      "withdrawn_excluded": [
+        {
+          "group_id": "DG1-warm-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG2-rain-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG3-wash-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG4-two-cores",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG5-fleece-core",
+          "ok": true,
+          "deficient_item_ids": []
+        },
+        {
+          "group_id": "DG6-tail",
+          "ok": false,
+          "deficient_item_ids": [
+            "GF-021",
+            "GF-022",
+            "GF-023",
+            "GF-024"
+          ]
+        }
+      ]
+    }
+  }
+}

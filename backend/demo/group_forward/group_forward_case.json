@@ -1,0 +1,811 @@
+{
+  "case_id": "lingwan-group-forward-companions",
+  "name": "菱湾捐赠点 · 分组样衣与伙伴签收演示",
+  "garments": [
+    {
+      "id": "GF-001",
+      "tags": "warm.hood",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 4,
+      "priority": 1
+    },
+    {
+      "id": "GF-002",
+      "tags": "warm.hood.easy_zip",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "market_sort",
+      "queue_days": 7,
+      "priority": 2
+    },
+    {
+      "id": "GF-003",
+      "tags": "warm.hood.fleece",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "market_sort",
+      "queue_days": 10,
+      "priority": 3
+    },
+    {
+      "id": "GF-004",
+      "tags": "warm.hood.washable",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 13,
+      "priority": 0
+    },
+    {
+      "id": "GF-005",
+      "tags": "rain_shell.light",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 16,
+      "priority": 1
+    },
+    {
+      "id": "GF-006",
+      "tags": "rain_shell",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "market_sort",
+      "queue_days": 19,
+      "priority": 2
+    },
+    {
+      "id": "GF-007",
+      "tags": "rain_shell.light.high_vis",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 22,
+      "priority": 3
+    },
+    {
+      "id": "GF-008",
+      "tags": "easy_zip.warm",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 25,
+      "priority": 0
+    },
+    {
+      "id": "GF-009",
+      "tags": "easy_zip.warm.long",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "market_sort",
+      "queue_days": 3,
+      "priority": 1
+    },
+    {
+      "id": "GF-010",
+      "tags": "washable",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 6,
+      "priority": 2
+    },
+    {
+      "id": "GF-011",
+      "tags": "washable.light",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 9,
+      "priority": 3
+    },
+    {
+      "id": "GF-012",
+      "tags": "washable.easy_zip",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "market_sort",
+      "queue_days": 12,
+      "priority": 0
+    },
+    {
+      "id": "GF-013",
+      "tags": "long.warm",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 15,
+      "priority": 1
+    },
+    {
+      "id": "GF-014",
+      "tags": "fleece.warm",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 18,
+      "priority": 2
+    },
+    {
+      "id": "GF-015",
+      "tags": "fleece.hood",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "market_sort",
+      "queue_days": 21,
+      "priority": 3
+    },
+    {
+      "id": "GF-016",
+      "tags": "fleece.warm.hood",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 24,
+      "priority": 0
+    },
+    {
+      "id": "GF-017",
+      "tags": "fleece.light",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 2,
+      "priority": 1
+    },
+    {
+      "id": "GF-018",
+      "tags": "high_vis.rain_shell",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "market_sort",
+      "queue_days": 5,
+      "priority": 2
+    },
+    {
+      "id": "GF-019",
+      "tags": "high_vis.light",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 8,
+      "priority": 3
+    },
+    {
+      "id": "GF-020",
+      "tags": "high_vis.washable",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 11,
+      "priority": 0
+    },
+    {
+      "id": "GF-021",
+      "tags": "long.easy_zip",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "market_sort",
+      "queue_days": 14,
+      "priority": 1
+    },
+    {
+      "id": "GF-022",
+      "tags": "long.washable",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "west_sort",
+      "queue_days": 17,
+      "priority": 2
+    },
+    {
+      "id": "GF-023",
+      "tags": "light.easy_zip",
+      "kind": "item",
+      "size_band": "adult_m",
+      "location": "west_sort",
+      "queue_days": 20,
+      "priority": 3
+    },
+    {
+      "id": "GF-024",
+      "tags": "light.washable.easy_zip",
+      "kind": "item",
+      "size_band": "adult_l",
+      "location": "market_sort",
+      "queue_days": 23,
+      "priority": 0
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "west_partner",
+      "original_draft": {
+        "draft_id": "lingwan-original-manuscript-gf-001",
+        "batch_id": "lingwan-batch-gf-24",
+        "name": "菱湾同一批 24 件衣物原稿分组",
+        "groups": [
+          {
+            "group_id": "DG1-warm-core",
+            "sample_id": "GF-003",
+            "sample_tags": "warm.hood",
+            "member_ids": [
+              "GF-001",
+              "GF-002",
+              "GF-003",
+              "GF-004"
+            ]
+          },
+          {
+            "group_id": "DG2-rain-core",
+            "sample_id": "GF-006",
+            "sample_tags": "rain_shell",
+            "member_ids": [
+              "GF-005",
+              "GF-006",
+              "GF-007"
+            ]
+          },
+          {
+            "group_id": "DG3-wash-core",
+            "sample_id": "GF-010",
+            "sample_tags": "washable",
+            "member_ids": [
+              "GF-008",
+              "GF-009",
+              "GF-010"
+            ]
+          },
+          {
+            "group_id": "DG4-two-cores",
+            "sample_id": "GF-011",
+            "sample_tags": "washable.light",
+            "member_ids": [
+              "GF-011",
+              "GF-012",
+              "GF-013",
+              "GF-018",
+              "GF-019",
+              "GF-020"
+            ]
+          },
+          {
+            "group_id": "DG5-fleece-core",
+            "sample_id": "GF-016",
+            "sample_tags": "fleece.warm.hood",
+            "member_ids": [
+              "GF-014",
+              "GF-015",
+              "GF-016",
+              "GF-017"
+            ]
+          },
+          {
+            "group_id": "DG6-tail",
+            "sample_id": "GF-022",
+            "sample_tags": "long.washable",
+            "member_ids": [
+              "GF-021",
+              "GF-022",
+              "GF-023",
+              "GF-024"
+            ]
+          }
+        ]
+      },
+      "history": [
+        {
+          "receipt_id": "W-R1",
+          "seq": 1,
+          "withdrawn": false,
+          "actor": "station-clerk",
+          "groups": [
+            {
+              "group_id": "W-A",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "W-B",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "W-C",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "W-D",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ]
+            },
+            {
+              "group_id": "W-E",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "W-F",
+              "member_ids": [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "W-P",
+              "member_ids": [
+                "GF-021",
+                "GF-022"
+              ]
+            },
+            {
+              "group_id": "W-S",
+              "member_ids": [
+                "GF-023"
+              ]
+            }
+          ]
+        },
+        {
+          "receipt_id": "W-R2-WITHDRAWN",
+          "seq": 2,
+          "withdrawn": true,
+          "actor": "west-supervisor",
+          "groups": [
+            {
+              "group_id": "W-A2",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "W-B2",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "W-C2",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "W-D2",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ]
+            },
+            {
+              "group_id": "W-Ea",
+              "member_ids": [
+                "GF-014",
+                "GF-015"
+              ]
+            },
+            {
+              "group_id": "W-Eb",
+              "member_ids": [
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "W-F2",
+              "member_ids": [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "W-P2",
+              "member_ids": [
+                "GF-021",
+                "GF-022"
+              ]
+            },
+            {
+              "group_id": "W-S2",
+              "member_ids": [
+                "GF-023"
+              ]
+            }
+          ]
+        },
+        {
+          "receipt_id": "W-R3",
+          "seq": 3,
+          "withdrawn": false,
+          "actor": "station-clerk",
+          "groups": [
+            {
+              "group_id": "W-A3",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "W-B3",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "W-C3",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "W-D3",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ]
+            },
+            {
+              "group_id": "W-E3",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "W-F3",
+              "member_ids": [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "W-P3",
+              "member_ids": [
+                "GF-021",
+                "GF-022"
+              ]
+            },
+            {
+              "group_id": "W-S3",
+              "member_ids": [
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        }
+      ],
+      "min_partners": 2,
+      "recompile_mode": "partition",
+      "include_withdrawn": true
+    },
+    {
+      "station_id": "market_partner",
+      "original_draft": {
+        "draft_id": "lingwan-original-manuscript-gf-001",
+        "batch_id": "lingwan-batch-gf-24",
+        "name": "菱湾同一批 24 件衣物原稿分组",
+        "groups": [
+          {
+            "group_id": "DG1-warm-core",
+            "sample_id": "GF-003",
+            "sample_tags": "warm.hood",
+            "member_ids": [
+              "GF-001",
+              "GF-002",
+              "GF-003",
+              "GF-004"
+            ]
+          },
+          {
+            "group_id": "DG2-rain-core",
+            "sample_id": "GF-006",
+            "sample_tags": "rain_shell",
+            "member_ids": [
+              "GF-005",
+              "GF-006",
+              "GF-007"
+            ]
+          },
+          {
+            "group_id": "DG3-wash-core",
+            "sample_id": "GF-010",
+            "sample_tags": "washable",
+            "member_ids": [
+              "GF-008",
+              "GF-009",
+              "GF-010"
+            ]
+          },
+          {
+            "group_id": "DG4-two-cores",
+            "sample_id": "GF-011",
+            "sample_tags": "washable.light",
+            "member_ids": [
+              "GF-011",
+              "GF-012",
+              "GF-013",
+              "GF-018",
+              "GF-019",
+              "GF-020"
+            ]
+          },
+          {
+            "group_id": "DG5-fleece-core",
+            "sample_id": "GF-016",
+            "sample_tags": "fleece.warm.hood",
+            "member_ids": [
+              "GF-014",
+              "GF-015",
+              "GF-016",
+              "GF-017"
+            ]
+          },
+          {
+            "group_id": "DG6-tail",
+            "sample_id": "GF-022",
+            "sample_tags": "long.washable",
+            "member_ids": [
+              "GF-021",
+              "GF-022",
+              "GF-023",
+              "GF-024"
+            ]
+          }
+        ]
+      },
+      "history": [
+        {
+          "receipt_id": "M-R1",
+          "seq": 1,
+          "withdrawn": false,
+          "actor": "station-clerk",
+          "groups": [
+            {
+              "group_id": "M-1a",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "M-2a",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "M-3a",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "M-4a",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ]
+            },
+            {
+              "group_id": "M-5a",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "M-6a",
+              "member_ids": [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "M-7a",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        },
+        {
+          "receipt_id": "M-R2-WITHDRAWN",
+          "seq": 2,
+          "withdrawn": true,
+          "actor": "market-supervisor",
+          "groups": [
+            {
+              "group_id": "M-1b",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "M-2b",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "M-3b",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "M-4b",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ]
+            },
+            {
+              "group_id": "M-5b",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "M-6b",
+              "member_ids": [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "M-7a",
+              "member_ids": [
+                "GF-021",
+                "GF-022"
+              ]
+            },
+            {
+              "group_id": "M-7b",
+              "member_ids": [
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        },
+        {
+          "receipt_id": "M-R3",
+          "seq": 3,
+          "withdrawn": false,
+          "actor": "station-clerk",
+          "groups": [
+            {
+              "group_id": "M-1c",
+              "member_ids": [
+                "GF-001",
+                "GF-002",
+                "GF-003",
+                "GF-004"
+              ]
+            },
+            {
+              "group_id": "M-2c",
+              "member_ids": [
+                "GF-005",
+                "GF-006",
+                "GF-007"
+              ]
+            },
+            {
+              "group_id": "M-3c",
+              "member_ids": [
+                "GF-008",
+                "GF-009",
+                "GF-010"
+              ]
+            },
+            {
+              "group_id": "M-4c",
+              "member_ids": [
+                "GF-011",
+                "GF-012",
+                "GF-013"
+              ]
+            },
+            {
+              "group_id": "M-5c",
+              "member_ids": [
+                "GF-014",
+                "GF-015",
+                "GF-016",
+                "GF-017"
+              ]
+            },
+            {
+              "group_id": "M-6c",
+              "member_ids": [
+                "GF-018",
+                "GF-019",
+                "GF-020"
+              ]
+            },
+            {
+              "group_id": "M-7c",
+              "member_ids": [
+                "GF-021",
+                "GF-022",
+                "GF-023",
+                "GF-024"
+              ]
+            }
+          ]
+        }
+      ],
+      "min_partners": 2,
+      "recompile_mode": "resample",
+      "include_withdrawn": true
+    }
+  ]
+}
